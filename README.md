@@ -12,3 +12,12 @@ Open `index.html`. To load the optional `assets/heart.glb`, serve the folder (br
 - `js/script.js` – language switch, updates, animation, 3D heart
 - `assets/heart.glb` – optional anatomical model
 - `PROMPT.docx` – the original project prompt
+
+Student Name: Wafaaa-ss
+ID: missing
+
+Evaluation:
+5/10
+1. layout. 
+2. icons missing. 
+3. animation
